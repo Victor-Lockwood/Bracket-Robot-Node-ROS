@@ -120,7 +120,7 @@ class RobotNode(Node):
         self.servo_kit.continuous_servo[0].throttle = -1
         self.servo_kit.continuous_servo[1].throttle = 1
         
-        time.sleep(.5)
+        time.sleep(1)
 
         self.servo_kit.continuous_servo[0].throttle = 0
         self.servo_kit.continuous_servo[1].throttle = 0
@@ -129,25 +129,25 @@ class RobotNode(Node):
         self.servo_kit.continuous_servo[0].throttle = 1
         self.servo_kit.continuous_servo[1].throttle = -1
         
-        time.sleep(.5)
-
-        self.servo_kit.continuous_servo[0].throttle = 0
-        self.servo_kit.continuous_servo[1].throttle = 0
-
-    def turn_right(self):
-        self.servo_kit.continuous_servo[0].throttle = -1
-        self.servo_kit.continuous_servo[1].throttle = -1
-        
-        time.sleep(.5)
+        time.sleep(1)
 
         self.servo_kit.continuous_servo[0].throttle = 0
         self.servo_kit.continuous_servo[1].throttle = 0
 
     def turn_left(self):
+        self.servo_kit.continuous_servo[0].throttle = -1
+        self.servo_kit.continuous_servo[1].throttle = -1
+        
+        time.sleep(1)
+
+        self.servo_kit.continuous_servo[0].throttle = 0
+        self.servo_kit.continuous_servo[1].throttle = 0
+
+    def turn_right(self):
         self.servo_kit.continuous_servo[0].throttle = 1
         self.servo_kit.continuous_servo[1].throttle = 1
         
-        time.sleep(.5)
+        time.sleep(1)
 
         self.servo_kit.continuous_servo[0].throttle = 0
         self.servo_kit.continuous_servo[1].throttle = 0
