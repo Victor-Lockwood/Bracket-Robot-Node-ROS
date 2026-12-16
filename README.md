@@ -1,6 +1,6 @@
 # Bracket Robot ROS Node
 
-This project was for a little robot I built named Bracket.  Bracket ran on a Raspberry Pi 4, could speak through some small speakers, had a webcam camera and was driven by two continuous servo motors.  I have never built a robot before, so this was my first attempt at it.  Screenshots of the CAD files are in the images folder.
+This project was for a little robot I built named Bracket.  Bracket ran on a Raspberry Pi 4 running Ubuntu 22.04, could speak through some small speakers, had a webcam camera and was driven by two continuous servo motors.  I have never built a robot before, so this was my first attempt at it.  Screenshots of the CAD files are in the images folder.
 
 Bracket's job was simple: to make it through a very simple maze using only an ultrasonic ping sensor, basic object detection from posted "landmarks" and a local LLM.  This is a lot to ask of a Raspberry Pi 4, so object detection and hosting of the LLM was handled by a host computer running [a controller node](https://github.com/Victor-Lockwood/Bracket-Controller-ROS-Node).
 
