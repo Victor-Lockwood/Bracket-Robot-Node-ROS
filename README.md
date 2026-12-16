@@ -8,5 +8,7 @@ Bracket itself had very simple tasks.  It published pings, spoke to the user if 
 
 In the end, Bracket wasn't very good at its task.  The LLM would often get confused, would take wrong turns even when explicitly told what to do at a specific landmark, and took 10 minutes between generating instructions.  But, in the end, through a miracle, Bracket made it to the end of the maze, saving my demo grade.
 
+Claude was used to diagnose various system configuration errors on the Raspberry Pi.
+
 ## Requirements
 This node was tested using ROS 2 Humble on Ubuntu 22.04.  It requires the GPIO Zero and Adafruit Servokit libraries.
